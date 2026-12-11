@@ -1,619 +1,416 @@
 # System Design
 
-A comprehensive learning repository covering **System Design fundamentals, software architecture, scalability, distributed systems, database design, performance optimization, and real-world system design case studies.**
+<p align="center">
+  <strong>Master the Art of Designing Scalable, Reliable & High-Performance Systems.</strong>
+</p>
 
-## 📌 About This Repository
+<p align="center">
+  <img src="https://img.shields.io/badge/System%20Design-Learning%20Roadmap-2563EB?style=for-the-badge" alt="System Design Roadmap" />
+  <img src="https://img.shields.io/badge/Level-Beginner%20to%20Advanced-16A34A?style=for-the-badge" alt="Beginner to Advanced" />
+  <img src="https://img.shields.io/badge/Documentation-Markdown-64748B?style=for-the-badge" alt="Markdown Documentation" />
+</p>
 
-This repository is dedicated to learning and understanding **System Design** from beginner to advanced levels.
+<p align="center">
+  A structured and continuously evolving knowledge base for learning System Design, Software Architecture, Distributed Systems, Scalability, and Real-World Application Design.
+</p>
 
-It provides structured notes, technical explanations, architecture concepts, diagrams, practical examples, and real-world case studies to develop a strong understanding of how scalable, reliable, maintainable, and high-performance software systems are designed.
+---
 
-The goal is to understand how different components of a software application communicate, process requests, store data, handle traffic, and operate efficiently at scale.
+## 📖 Overview
 
-Whether you are learning software architecture for the first time or exploring distributed systems, this repository provides a step-by-step learning path.
+**System Design** is a fundamental discipline in software engineering that focuses on defining the architecture, components, communication, data flow, and infrastructure of software applications.
 
-## 🎯 Learning Objectives
+This repository is a comprehensive learning resource designed to build a strong foundation in designing software systems — from understanding basic client-server communication to architecting large-scale distributed applications.
 
-- Understand the fundamentals of System Design.
-- Learn software architecture and architectural patterns.
-- Understand functional and non-functional requirements.
-- Design scalable and reliable applications.
-- Learn database design and optimization techniques.
-- Understand caching, load balancing, and content delivery.
-- Explore distributed systems and microservices.
-- Understand system communication and data flow.
-- Learn fault tolerance and high availability.
-- Design real-world software systems.
+It brings together essential concepts, architectural patterns, technical explanations, visual diagrams, practical examples, and real-world design scenarios in one organized place.
 
-## 🧠 What is System Design?
+The objective is not just to understand individual technologies, but to understand **how complete software systems are designed, how their components interact, and how architectural decisions affect scalability, reliability, performance, and maintainability.**
 
-System Design is the process of defining the architecture, components, modules, interfaces, data flow, and infrastructure required to build a software system.
+## 🎯 Repository Goals
 
-It focuses on how different parts of an application work together to satisfy functional and non-functional requirements.
+- Build a strong foundation in System Design and Software Architecture.
+- Understand High-Level Design (HLD) and Low-Level Design (LLD).
+- Learn how to design scalable and highly available applications.
+- Explore databases, caching, networking, and distributed systems.
+- Understand architectural patterns and their practical applications.
+- Analyze performance, reliability, and security trade-offs.
+- Develop the ability to design real-world software applications.
+- Maintain structured technical notes and practical design references.
 
-### Key Characteristics
+## 🗺️ Learning Roadmap
 
-- **Scalability:** Ability to handle increasing users and workloads.
-- **Availability:** Ability to remain operational when users need it.
-- **Reliability:** Ability to perform consistently and correctly.
-- **Performance:** Ability to process requests efficiently.
-- **Maintainability:** Ability to modify and improve the system easily.
-- **Security:** Ability to protect data and system resources.
-- **Fault Tolerance:** Ability to continue operating despite component failures.
+The repository follows a progressive learning path, moving from fundamental concepts to advanced architectural design.
 
-## 📚 Complete Learning Roadmap
+### Phase 01 — Foundations
 
-### 01. Introduction to System Design
+| No. | Topic | Key Areas |
+|---|---|---|
+| 01 | Introduction to System Design | Fundamentals, importance, HLD, LLD |
+| 02 | Software Architecture | Architecture styles, components, design principles |
+| 03 | Requirements Engineering | Functional and non-functional requirements |
+| 04 | Networking Fundamentals | HTTP, HTTPS, DNS, TCP, UDP, TLS |
+| 05 | Client-Server Communication | REST, GraphQL, WebSockets, SSE |
 
-- What is System Design?
-- Why is System Design important?
-- Importance of software architecture
-- Types of System Design
-  - High-Level Design (HLD)
-  - Low-Level Design (LLD)
-- System Design principles
-- Real-world applications of System Design
-- Common System Design challenges
+### Phase 02 — Core Building Blocks
 
-### 02. Fundamentals of Software Architecture
+| No. | Topic | Key Areas |
+|---|---|---|
+| 06 | Scalability & Performance | Horizontal scaling, vertical scaling, latency, throughput |
+| 07 | Load Balancing | Algorithms, health checks, reverse proxies |
+| 08 | Caching | Cache strategies, invalidation, Redis, eviction |
+| 09 | Database Fundamentals | SQL, NoSQL, indexing, normalization, transactions |
+| 10 | Database Scaling | Replication, sharding, partitioning, consistency |
 
-- What is software architecture?
-- Architecture components
-- Client-Server Architecture
-- Two-Tier Architecture
-- Three-Tier Architecture
-- N-Tier Architecture
-- Layered Architecture
-- Event-Driven Architecture
-- Service-Oriented Architecture (SOA)
-- Microservices Architecture
-- Monolithic Architecture
-- Modular Monolith Architecture
+### Phase 03 — Distributed Architecture
 
-### 03. Requirements Gathering and Analysis
+| No. | Topic | Key Areas |
+|---|---|---|
+| 11 | Distributed Systems | CAP theorem, consensus, consistency models |
+| 12 | Microservices | Service discovery, API gateways, service communication |
+| 13 | Messaging Systems | Message queues, Kafka, RabbitMQ, Pub/Sub |
+| 14 | Content Delivery Networks | Edge servers, CDN caching, content distribution |
+| 15 | API Design & Rate Limiting | REST design, throttling, rate-limiting algorithms |
 
-- Understanding business requirements
-- Functional Requirements
-- Non-Functional Requirements
-- Scalability requirements
-- Availability requirements
-- Reliability requirements
-- Performance requirements
-- Security requirements
-- Capacity planning
-- Constraints and assumptions
-- Identifying system bottlenecks
+### Phase 04 — Production-Ready Systems
 
-### 04. Networking Fundamentals
+| No. | Topic | Key Areas |
+|---|---|---|
+| 16 | System Security | Authentication, authorization, encryption, API security |
+| 17 | Reliability & Fault Tolerance | Failover, redundancy, circuit breakers, disaster recovery |
+| 18 | Observability & Monitoring | Logs, metrics, tracing, alerts, SLI, SLO, SLA |
+| 19 | Cloud & Infrastructure | Cloud computing, Docker, Kubernetes, CI/CD |
+| 20 | System Design Patterns | Saga, CQRS, Event Sourcing, Bulkhead, Circuit Breaker |
 
-- Introduction to Computer Networks
-- OSI Model
-- TCP/IP Model
-- HTTP and HTTPS
-- HTTP Request and Response
-- HTTP Methods
-- HTTP Status Codes
-- DNS (Domain Name System)
-- IP Address and Ports
-- TCP vs UDP
-- WebSockets
-- REST API
-- GraphQL
-- gRPC
-- Network Latency and Bandwidth
-- SSL/TLS
+### Phase 05 — Architecture & Design Practice
 
-### 05. Client-Server Communication
+| No. | Topic | Key Areas |
+|---|---|---|
+| 21 | Low-Level Design (LLD) | OOP, SOLID, UML, design patterns |
+| 22 | High-Level Design (HLD) | Architecture, capacity planning, data flow, trade-offs |
+| 23 | Real-World Case Studies | Design of popular applications and scalable services |
 
-- How client-server communication works
-- Request-response lifecycle
-- Stateless vs Stateful communication
-- Synchronous vs Asynchronous communication
-- Polling
-- Long Polling
-- Server-Sent Events (SSE)
-- WebSockets
-- API Gateway
-- Backend-for-Frontend (BFF)
-- Reverse Proxy
-- Forward Proxy
+---
 
-### 06. Scalability and Performance
+## 🧱 System Design Fundamentals
 
-- What is scalability?
+A well-designed system is built by combining multiple components that work together to deliver a reliable and efficient application.
+
+### Core Building Blocks
+
+| Component | Responsibility |
+|---|---|
+| Client | Sends requests and consumes application services |
+| DNS | Resolves domain names into IP addresses |
+| Load Balancer | Distributes incoming traffic across servers |
+| API Gateway | Manages and routes API requests |
+| Application Server | Processes application business logic |
+| Cache | Stores frequently accessed data |
+| Database | Stores and retrieves persistent data |
+| Message Queue | Enables asynchronous communication |
+| CDN | Delivers content from geographically distributed locations |
+| Monitoring | Tracks system health and performance |
+
+### Typical System Architecture
+
+```mermaid
+flowchart TD
+    A[Client / Browser / Mobile App]
+    B[DNS]
+    C[CDN]
+    D[Load Balancer]
+    E[API Gateway]
+    F[Application Servers]
+    G[Cache / Redis]
+    H[Database]
+    I[Message Queue]
+    J[Background Workers]
+    K[Monitoring and Logging]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    F --> I
+    I --> J
+    F --> K
+    J --> K
+```
+
+*Illustrative architecture showing common components. Actual architecture depends on application requirements.*
+
+## 🏛️ High-Level Design vs Low-Level Design
+
+System Design is commonly approached through two complementary levels.
+
+| High-Level Design (HLD) | Low-Level Design (LLD) |
+|---|---|
+| Defines overall system architecture | Defines internal component implementation |
+| Focuses on services and infrastructure | Focuses on classes, methods, and objects |
+| Defines communication between components | Defines interactions between objects |
+| Covers databases and deployment architecture | Covers data structures and design patterns |
+| Focuses on scalability and reliability | Focuses on modularity and maintainability |
+
+## ⚙️ Important Architectural Concepts
+
+### Scalability
+The ability of a system to handle increased workloads.
+
 - Vertical Scaling
 - Horizontal Scaling
-- Scaling strategies
-- Stateless application design
-- Performance optimization
-- Throughput
-- Latency
-- Response Time
-- Concurrency
-- Parallelism
-- Bottleneck identification
-- Capacity planning
 - Auto Scaling
+- Stateless Architecture
 
-### 07. Load Balancing
+### Availability and Reliability
+The ability to keep services operational and deliver correct results.
 
-- What is Load Balancing?
-- Why is Load Balancing required?
-- How Load Balancers work
-- Layer 4 vs Layer 7 Load Balancing
-- Hardware vs Software Load Balancers
-- Load Balancing Algorithms
-  - Round Robin
-  - Weighted Round Robin
-  - Least Connections
-  - Weighted Least Connections
-  - IP Hash
-  - Least Response Time
-- Health Checks
-- Session Persistence
-- Reverse Proxy and Load Balancing
-
-### 08. Caching Strategies
-
-- What is caching?
-- Why is caching important?
-- Cache Architecture
-- Client-Side Caching
-- Browser Caching
-- Server-Side Caching
-- Database Caching
-- Distributed Caching
-- Cache-Aside Pattern
-- Read-Through Cache
-- Write-Through Cache
-- Write-Back Cache
-- Write-Around Cache
-- Cache Invalidation
-- Cache Eviction Policies
-  - LRU
-  - LFU
-  - FIFO
-  - TTL
-- Redis Fundamentals
-- Cache Consistency
-
-### 09. Database Fundamentals
-
-- Introduction to Databases
-- Relational Databases (SQL)
-- Non-Relational Databases (NoSQL)
-- SQL vs NoSQL
-- Database Schema Design
-- Tables, Rows, and Columns
-- Primary Keys and Foreign Keys
-- Relationships
-  - One-to-One
-  - One-to-Many
-  - Many-to-Many
-- Normalization
-- Denormalization
-- Database Indexing
-- Query Optimization
-- Transactions
-- ACID Properties
-- Database Connection Pooling
-
-### 10. Database Scaling and Distribution
-
-- Database Replication
-- Primary-Replica Architecture
-- Synchronous Replication
-- Asynchronous Replication
-- Database Sharding
-- Horizontal Partitioning
-- Vertical Partitioning
-- Consistent Hashing
-- Partition Keys
-- Read Replicas
-- Database Failover
-- Multi-Region Databases
-- Distributed Transactions
-- Eventual Consistency
-
-### 11. Distributed Systems
-
-- Introduction to Distributed Systems
-- Characteristics of Distributed Systems
-- Distributed Architecture
-- CAP Theorem
-- Consistency Models
-- Strong Consistency
-- Eventual Consistency
-- Causal Consistency
-- Distributed Consensus
-- Leader Election
-- Distributed Locking
-- Time Synchronization
-- Network Partitions
-- Split-Brain Problem
-- Fault Tolerance
-- Idempotency
-- Retry Mechanisms
-- Exponential Backoff
-
-### 12. Microservices Architecture
-
-- What are Microservices?
-- Monolithic vs Microservices
-- Microservices Architecture
-- Service Decomposition
-- Service Discovery
-- API Gateway Pattern
-- Inter-Service Communication
-- Synchronous Communication
-- Asynchronous Communication
-- Service Registry
-- Centralized Configuration
-- Distributed Logging
-- Distributed Tracing
-- Circuit Breaker Pattern
-- Saga Pattern
-- Strangler Fig Pattern
-- Database per Service
-- Microservices Deployment
-
-### 13. Message Queues and Event-Driven Architecture
-
-- What is Message Queuing?
-- What is Event-Driven Architecture?
-- Synchronous vs Asynchronous Processing
-- Message Brokers
-- Producers and Consumers
-- Message Queue vs Pub/Sub
-- Message Delivery Guarantees
-- At-Most-Once Delivery
-- At-Least-Once Delivery
-- Exactly-Once Processing Concepts
-- Dead Letter Queues
-- Retry and Acknowledgment
-- Eventual Consistency
-- Event Sourcing
-- CQRS Pattern
-- Kafka Fundamentals
-- RabbitMQ Fundamentals
-
-### 14. Content Delivery Network (CDN)
-
-- What is a CDN?
-- Why is CDN required?
-- How CDN works
-- Edge Servers
-- Origin Servers
-- CDN Caching
-- Static Content Delivery
-- Dynamic Content Delivery
-- Cache-Control Headers
-- CDN Invalidation
-- Geographic Distribution
-- CDN vs Reverse Proxy
-
-### 15. API Design and Rate Limiting
-
-- API Design Principles
-- RESTful API Design
-- API Versioning
-- Pagination
-- Filtering and Sorting
-- API Authentication
-- API Authorization
-- Rate Limiting
-- Throttling
-- Rate Limiting Algorithms
-  - Token Bucket
-  - Leaky Bucket
-  - Fixed Window Counter
-  - Sliding Window Log
-  - Sliding Window Counter
-- API Gateway Rate Limiting
-- Request Validation
-- API Security
-
-### 16. Security in System Design
-
-- Authentication vs Authorization
-- Session-Based Authentication
-- Token-Based Authentication
-- JWT
-- OAuth 2.0
-- OpenID Connect
-- Role-Based Access Control (RBAC)
-- Encryption at Rest
-- Encryption in Transit
-- HTTPS and TLS
-- Password Hashing
-- SQL Injection
-- Cross-Site Scripting (XSS)
-- Cross-Site Request Forgery (CSRF)
-- DDoS Protection
-- Secrets Management
-- Principle of Least Privilege
-
-### 17. Reliability and Fault Tolerance
-
-- System Reliability
 - High Availability
 - Fault Tolerance
 - Redundancy
-- Failover and Recovery
-- Active-Active Architecture
-- Active-Passive Architecture
-- Health Checks
-- Heartbeats
+- Failover
+- Disaster Recovery
+
+### Performance
+The ability to process requests efficiently.
+
+- Latency
+- Throughput
+- Concurrency
+- Caching
+- Database Optimization
+
+### Consistency
+The correctness and synchronization of data across system components.
+
+- Strong Consistency
+- Eventual Consistency
+- Read-After-Write Consistency
+- Distributed Transactions
+
+## 🔍 Important Design Trade-Offs
+
+System Design is about making informed decisions based on requirements and constraints. There is rarely one perfect architecture for every application.
+
+| Design Decision | Trade-Off |
+|---|---|
+| SQL vs NoSQL | Relational structure vs flexible data models |
+| Monolith vs Microservices | Simplicity vs independent service deployment |
+| Synchronous vs Asynchronous | Immediate response vs decoupled processing |
+| Consistency vs Availability | Data consistency vs availability during network partitions |
+| Caching vs Direct Database Access | Faster reads vs cache consistency |
+| Replication vs Sharding | Data redundancy vs data distribution |
+| Vertical vs Horizontal Scaling | Simplicity vs distributed complexity |
+
+---
+
+## 🧩 Real-World System Design Case Studies
+
+Apply the concepts through practical architecture exercises.
+
+### Application Design
+
+| Application | Major Design Challenges |
+|---|---|
+| URL Shortener | Unique IDs, redirection, caching |
+| WhatsApp | Real-time messaging, delivery, presence |
+| Instagram | Media storage, feeds, social graph |
+| YouTube | Video upload, encoding, streaming |
+| Netflix | Content delivery, recommendation, streaming |
+| Amazon | Product catalog, inventory, orders |
+| Uber | Geolocation, matching, real-time tracking |
+| Twitter / X | News feeds, fan-out, high read traffic |
+| Food Delivery | Order management, location, notifications |
+| Online Ticket Booking | Concurrency, reservations, payments |
+
+### Infrastructure Design
+
+| System | Major Design Challenges |
+|---|---|
+| Distributed Cache | Data distribution, eviction, consistency |
+| Notification Service | Queuing, retries, delivery guarantees |
+| Rate Limiter | Request tracking, distributed counters |
+| Payment System | Idempotency, transactions, reliability |
+| File Storage Service | Uploads, object storage, metadata |
+| Search Engine | Indexing, retrieval, ranking |
+| Logging Platform | Ingestion, storage, querying |
+| API Gateway | Routing, authentication, throttling |
+
+---
+
+## 📐 Design Patterns & Architectural Patterns
+
+### Architectural Patterns
+
+- Monolithic Architecture
+- Modular Monolith
+- Layered Architecture
+- Microservices Architecture
+- Event-Driven Architecture
+- Serverless Architecture
+- Service-Oriented Architecture
+
+### Distributed System Patterns
+
+- API Gateway Pattern
 - Circuit Breaker Pattern
 - Retry Pattern
-- Timeout Handling
 - Bulkhead Pattern
-- Graceful Degradation
-- Disaster Recovery
-- Backup and Restore
-- Recovery Point Objective (RPO)
-- Recovery Time Objective (RTO)
-
-### 18. Observability and Monitoring
-
-- Introduction to Observability
-- Monitoring vs Observability
-- Application Logs
-- Metrics
-- Distributed Tracing
-- Centralized Logging
-- Health Monitoring
-- Alerting
-- Performance Monitoring
-- Error Tracking
-- Service Level Indicators (SLI)
-- Service Level Objectives (SLO)
-- Service Level Agreements (SLA)
-- Prometheus
-- Grafana
-- OpenTelemetry
-
-### 19. Cloud and Infrastructure Fundamentals
-
-- Introduction to Cloud Computing
-- IaaS, PaaS, and SaaS
-- Public, Private, and Hybrid Cloud
-- Virtual Machines
-- Containers
-- Docker Fundamentals
-- Kubernetes Fundamentals
-- Container Orchestration
-- Object Storage
-- Block Storage
-- File Storage
-- Infrastructure as Code
-- CI/CD Pipelines
-- Cloud Load Balancing
-- Multi-Region Deployment
-
-### 20. System Design Patterns
-
-- Layered Architecture Pattern
-- Client-Server Pattern
-- Microservices Pattern
-- API Gateway Pattern
-- Database per Service Pattern
-- Repository Pattern
-- Circuit Breaker Pattern
 - Saga Pattern
 - CQRS Pattern
 - Event Sourcing Pattern
 - Strangler Fig Pattern
 - Sidecar Pattern
-- Bulkhead Pattern
-- Retry Pattern
-- Ambassador Pattern
-- Backends for Frontends Pattern
+- Outbox Pattern
 
-### 21. Low-Level Design (LLD)
+### Object-Oriented Design Patterns
 
-- Introduction to Low-Level Design
-- Object-Oriented Programming Principles
-- SOLID Principles
-- DRY Principle
-- KISS Principle
-- YAGNI Principle
-- Classes and Objects
-- Interfaces and Abstract Classes
-- Encapsulation
-- Inheritance
-- Polymorphism
-- Composition vs Inheritance
-- UML Diagrams
-- Class Diagrams
-- Sequence Diagrams
-- Activity Diagrams
-- Design Patterns
-  - Singleton
-  - Factory
-  - Abstract Factory
-  - Builder
-  - Observer
-  - Strategy
-  - Adapter
-  - Decorator
-  - Facade
-  - Proxy
+- Singleton
+- Factory
+- Abstract Factory
+- Builder
+- Prototype
+- Observer
+- Strategy
+- Adapter
+- Decorator
+- Facade
+- Proxy
+- Command
 
-### 22. High-Level Design (HLD)
+---
 
-- Introduction to High-Level Design
-- Requirement Analysis
-- Capacity Estimation
-- Traffic Estimation
-- Storage Estimation
-- API Contract Design
-- Database Selection
-- Component Identification
-- Architecture Diagram
-- Data Flow Design
-- Scalability Planning
-- Reliability Planning
-- Security Considerations
-- Performance Optimization
-- Trade-Off Analysis
+## 🛠️ Technologies & Tools
 
-### 23. Real-World System Design Case Studies
+The following technologies are useful for understanding and implementing system architecture.
 
-- URL Shortener (TinyURL)
-- WhatsApp
-- Chat Application
-- Instagram
-- Facebook
-- Twitter / X
-- YouTube
-- Netflix
-- Amazon
-- Uber
-- Food Delivery Application
-- E-Commerce Platform
-- Payment Gateway
-- Notification System
-- File Storage System
-- Video Streaming Platform
-- Search Engine
-- Social Media News Feed
-- Ride Booking System
-- Online Ticket Booking System
-- Rate Limiter
-- Distributed Cache
-- Logging and Monitoring System
+| Category | Technologies |
+|---|---|
+| Programming | JavaScript, TypeScript, Python, Java, Go |
+| Frontend | React, Next.js |
+| Backend | Node.js, Express.js, FastAPI, Spring Boot |
+| Databases | PostgreSQL, MySQL, MongoDB |
+| Caching | Redis, Memcached |
+| Messaging | Apache Kafka, RabbitMQ |
+| Web Servers | Nginx, Apache |
+| Containers | Docker |
+| Orchestration | Kubernetes |
+| Cloud | AWS, Microsoft Azure, Google Cloud |
+| Monitoring | Prometheus, Grafana |
+| Observability | OpenTelemetry |
+| Version Control | Git, GitHub |
+
+*These are reference technologies for learning and experimentation, not mandatory dependencies for this notes repository.*
 
 ## 📂 Repository Structure
 
 ```text
 System-Design/
 │
-├── 01-Introduction-to-System-Design/
+├── 01-Foundations/
+│   ├── 01-Introduction-to-System-Design/
+│   ├── 02-Software-Architecture/
+│   ├── 03-Requirements-Engineering/
+│   ├── 04-Networking-Fundamentals/
+│   └── 05-Client-Server-Communication/
 │
-├── 02-Software-Architecture/
+├── 02-Core-Building-Blocks/
+│   ├── 06-Scalability-and-Performance/
+│   ├── 07-Load-Balancing/
+│   ├── 08-Caching/
+│   ├── 09-Database-Fundamentals/
+│   └── 10-Database-Scaling/
 │
-├── 03-Requirements-Gathering/
+├── 03-Distributed-Architecture/
+│   ├── 11-Distributed-Systems/
+│   ├── 12-Microservices/
+│   ├── 13-Messaging-Systems/
+│   ├── 14-Content-Delivery-Networks/
+│   └── 15-API-Design-and-Rate-Limiting/
 │
-├── 04-Networking-Fundamentals/
+├── 04-Production-Systems/
+│   ├── 16-System-Security/
+│   ├── 17-Reliability-and-Fault-Tolerance/
+│   ├── 18-Observability-and-Monitoring/
+│   ├── 19-Cloud-and-Infrastructure/
+│   └── 20-System-Design-Patterns/
 │
-├── 05-Client-Server-Communication/
+├── 05-Design-Practice/
+│   ├── 21-Low-Level-Design/
+│   ├── 22-High-Level-Design/
+│   └── 23-Real-World-Case-Studies/
 │
-├── 06-Scalability-and-Performance/
+├── diagrams/
+│   ├── architecture/
+│   ├── sequence/
+│   └── data-flow/
 │
-├── 07-Load-Balancing/
-│
-├── 08-Caching-Strategies/
-│
-├── 09-Database-Fundamentals/
-│
-├── 10-Database-Scaling/
-│
-├── 11-Distributed-Systems/
-│
-├── 12-Microservices-Architecture/
-│
-├── 13-Message-Queues/
-│
-├── 14-Content-Delivery-Network/
-│
-├── 15-API-Design-and-Rate-Limiting/
-│
-├── 16-Security/
-│
-├── 17-Reliability-and-Fault-Tolerance/
-│
-├── 18-Observability-and-Monitoring/
-│
-├── 19-Cloud-and-Infrastructure/
-│
-├── 20-System-Design-Patterns/
-│
-├── 21-Low-Level-Design/
-│
-├── 22-High-Level-Design/
-│
-├── 23-Real-World-Case-Studies/
+├── resources/
 │
 └── README.md
 ```
 
-*The repository structure may evolve as new concepts, examples, and case studies are added.*
+*The directory structure is a recommended organization and will evolve as learning materials are added.*
 
-## 📝 Learning Methodology
+## 📝 Documentation Standards
 
-Each topic is organized using a consistent learning approach:
+Every topic should follow a consistent documentation structure:
 
-1. **Introduction:** Understand the concept and its purpose.
-2. **Fundamentals:** Learn important terminology and core principles.
-3. **Architecture:** Understand components and how they interact.
-4. **Working Mechanism:** Learn how the concept works internally.
-5. **Diagrams:** Visualize architecture, communication, and data flow.
-6. **Examples:** Explore practical scenarios and implementations.
-7. **Advantages and Limitations:** Understand strengths and weaknesses.
-8. **Use Cases:** Identify where and when to apply the concept.
-9. **Trade-Offs:** Understand design decisions and alternatives.
+1. Introduction and definition
+2. Why the concept is needed
+3. How it works
+4. Architecture and internal components
+5. Important terminology
+6. Diagrams and visual explanations
+7. Practical examples
+8. Advantages and limitations
+9. Real-world use cases
+10. Design trade-offs and best practices
 
-## 📐 Important System Design Concepts
+## 📚 Recommended Learning Resources
 
-| Concept | Purpose |
-|---|---|
-| Load Balancer | Distributes incoming traffic |
-| Cache | Reduces repeated data retrieval |
-| CDN | Delivers content closer to users |
-| Database Sharding | Distributes database data |
-| Replication | Maintains additional data copies |
-| Message Queue | Enables asynchronous communication |
-| API Gateway | Provides a centralized API entry point |
-| Microservices | Separates an application into independent services |
-| Rate Limiter | Controls request frequency |
-| Circuit Breaker | Prevents repeated calls to failing services |
-| Distributed Lock | Coordinates access across distributed instances |
-| Monitoring | Tracks system health and performance |
+### Books
 
-## 🧩 Practical Design Exercises
+- [Designing Data-Intensive Applications](https://dataintensive.net/)
+- [System Design Interview – An Insider's Guide](https://www.amazon.com/dp/1736049119)
+- [Fundamentals of Software Architecture](https://www.oreilly.com/library/view/fundamentals-of-software/9781492043447/)
 
-The following exercises help apply theoretical concepts to real-world scenarios:
+### Documentation & References
 
-- Design a URL Shortener.
-- Design a scalable Chat Application.
-- Design an E-Commerce Platform.
-- Design a Notification Service.
-- Design a Video Streaming Platform.
-- Design a Social Media Feed.
-- Design a File Upload and Storage Service.
-- Design a Ride Booking Application.
-- Design a Payment Processing System.
-- Design a Distributed Rate Limiter.
-
-## 🔗 Recommended Learning Resources
-
-### Official Documentation
-
+- [System Design Primer](https://github.com/donnemartin/system-design-primer)
 - [AWS Architecture Center](https://aws.amazon.com/architecture/)
 - [Google Cloud Architecture Center](https://cloud.google.com/architecture)
 - [Microsoft Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/)
+- [Martin Fowler](https://martinfowler.com/)
 - [Kubernetes Documentation](https://kubernetes.io/docs/)
-- [Docker Documentation](https://docs.docker.com/)
 - [Redis Documentation](https://redis.io/docs/)
 - [Apache Kafka Documentation](https://kafka.apache.org/documentation/)
 
-### Additional Learning Resources
+## 🚀 Learning Progress
 
-- [System Design Primer](https://github.com/donnemartin/system-design-primer)
-- [Designing Data-Intensive Applications](https://dataintensive.net/)
-- [Martin Fowler – Software Architecture](https://martinfowler.com/architecture/)
-- [ByteByteGo](https://bytebytego.com/)
+This repository is continuously maintained and expanded as new topics are studied and practical examples are developed.
 
-## 🚀 Future Scope
+- [ ] Complete foundational concepts.
+- [ ] Document core building blocks.
+- [ ] Study distributed architecture.
+- [ ] Explore production system design.
+- [ ] Practice HLD and LLD.
+- [ ] Complete real-world design case studies.
+- [ ] Add architecture diagrams and practical examples.
 
-- More architecture diagrams and visual explanations.
-- Detailed HLD and LLD examples.
-- Real-world architecture case studies.
-- Distributed systems implementation examples.
-- Cloud architecture and deployment scenarios.
-- Performance benchmarking and optimization.
-- Advanced scalability and reliability concepts.
+## 🤝 Contributions
+
+Suggestions, corrections, and improvements are welcome.
+
+If you want to contribute:
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Add or improve documentation.
+4. Submit a Pull Request with a clear description.
+
+Please keep explanations technically accurate, well-structured, and easy to understand.
 
 ## 👨‍💻 Author
 
@@ -626,8 +423,10 @@ Frontend Developer | React.js | JavaScript | TypeScript | Redux Toolkit
 
 ---
 
-## ⭐ Support
+<p align="center">
+  <strong>Understand the fundamentals. Think in architecture. Design for scale.</strong>
+</p>
 
-If you find this repository useful for learning System Design, consider giving it a star ⭐.
-
-**Learn the fundamentals. Understand the architecture. Design scalable systems.**
+<p align="center">
+  ⭐ If this repository helps you learn System Design, consider giving it a star!
+</p>
